@@ -1,26 +1,24 @@
 # Site settings
-name: Brittany Chiang
-title: Brittany Chiang | Front End Software Engineer
-description: Design-minded front-end software engineer focused on building beautiful interfaces and experiences
-url: https://bchiang7.github.io/
+name: Truong Phuc Nguyen
+title: Phuc Nguyen | Full-Stack Software Engineer
+description: Crafting scalable web & mobile apps, with a focus on clean UI/UX and efficient system design.
+url: https://github.com/ngitz/Profile
 baseurl: ''
-email: brittany.chiang@gmail.com
-cover: https://bchiang7.github.io/img/og.png
-logo: https://bchiang7.github.io/img/emojis/technologist.png
-resume: https://bchiang7.github.io/resume.pdf
+email: truongphucnguyen.dev@gmail.com
+cover: /img/logo/cover.png
+logo: /img/logo/logo.png
+resume: /resume/resume.pdf
 social:
   - title: email
-    url: mailto:brittany.chiang@gmail.com
-  - title: twitter
-    url: https://twitter.com/bchiang7
+    url: mailto:truongphucnguyen.dev@gmail.com
   - title: instagram
-    url: https://instagram.com/bchiang7
-  - title: codepen
-    url: http://codepen.io/bchiang7
+    url: https://instagram.com/ngu.ien
+  - title: facebook
+    url: https://www.facebook.com/ngui3n
   - title: github
-    url: https://github.com/bchiang7
+    url: https://github.com/ngitz
   - title: linkedin
-    url: https://www.linkedin.com/in/bchiang7
+    url: https://www.linkedin.com/in/truongphucnguyendev
 
 # Build settings
 markdown: kramdown

@@ -1,19 +1,19 @@
 {
-  "name": "brittanychiang.com",
+  "name": "phucnguyen.com",
   "version": "4.0.0",
   "description": "Personal website migrated from Jekyll to Next.js",
   "repository": {
     "type": "git",
-    "url": "https://github.com/bchiang7/bchiang7.github.io"
+    "url": "https://github.com/ngitz/Profile"
   },
-  "homepage": "https://github.com/bchiang7/bchiang7.github.io",
+  "homepage": "https://github.com/ngitz/Profile",
   "scripts": {
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
     "lint": "next lint"
   },
-  "author": "Brittany Chiang",
+  "author": "Phuc Nguyen",
   "license": "ISC",
   "dependencies": {
     "js-yaml": "^4.1.0",

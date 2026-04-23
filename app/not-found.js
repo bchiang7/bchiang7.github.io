@@ -21,7 +21,7 @@ export default function NotFoundPage() {
       <SiteClientEffects />
       <div className="not-found">
         <ThemeSwitch />
-        <div className="name">Brittany Chiang</div>
+        <div className="name">Phuc Nguyen</div>
         <img src="/img/emojis/thinking-face.png" alt="thinking face" />
         <h1>Hmmm...</h1>
         <h2>

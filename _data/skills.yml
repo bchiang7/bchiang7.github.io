@@ -1,33 +1,33 @@
 languages:
-  - item: JavaScript (ES6)
-  - item: TypeScript
+  - item: C#
+  - item: JavaScript (ES6+)
+  - item: Dart
   - item: HTML
-  - item: CSS/Sass
-  - item: Python
+  - item: CSS/SCSS
   - item: SQL
-  - item: R
 
 frameworks:
-  - item: Ember & Glimmer
-  - item: React
-  - item: Jekyll
-  - item: Node
-  - item: D3
-  - item: Wordpress
-  - item: Timber
+  - item: AngularJS
+  - item: ReactJS
+  - item: Flutter
+  - item: ASP.NET MVC
+  - item: .NET Core
+  - item: Node.js
 
 tools:
-  - item: Bash
-  - item: Git & Github
-  - item: Gulp & Grunt
-  - item: Chrome DevTools
+  - item: Git & GitHub
   - item: Postman
-  - item: MongoDB
+  - item: Swagger
+  - item: Visual Studio
+  - item: VS Code
+
+database:
+  - item: SQL Server
+  - item: MySQL
+  - item: PostgreSQL
 
 design:
-  - item: Sketch
-  - item: InDesign
-  - item: InVision
-  - item: Prototyping
+  - item: UI/UX Design
+  - item: Responsive Design
   - item: Wireframing
-  - item: User Testing
+  - item: Prototyping

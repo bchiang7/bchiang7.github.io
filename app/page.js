@@ -5,33 +5,12 @@ const { site, experience, skills, otherProjects } = getSiteData();
 
 const featuredProjects = [
   {
-    className: 'project blistabloc',
-    href: 'https://blistabloc.com/',
-    name: 'blistabloc',
-    caption:
-      'Custom wordpress theme built with Timber and Woocommerce for blistabloc, the only reactive shoe insert that prevents blisters from forming.',
-    image: '/img/featured/blistabloc/blistabloc.png',
-    imageAlt: 'blistabloc',
-  },
-  {
-    className: 'project screentime',
-    href: 'https://play.google.com/store/apps/details?id=com.starry.management',
-    name: 'ScreenTime 2.0',
-    caption:
-      'Starry Station feature that provided users with the ability to easily filter content, pause the internet, and even create custom rules for blocking apps like Facebook and Twitter right from their phones.',
-    phones: [
-      '/img/featured/screentime/screentime1.png',
-      '/img/featured/screentime/screentime3.png',
-      '/img/featured/screentime/screentime4.png',
-    ],
-  },
-  {
-    className: 'project interventions',
-    href: 'https://interventions.design/',
-    name: 'Interventions',
-    caption: "Interactive marketing website for Northeastern's first annual student-led design conference, Interventions.",
-    image: '/img/featured/interventions/interventions.png',
-    imageAlt: 'Interventions',
+    className: 'project cando',
+    href: '#',
+    name: 'cando',
+    caption: 'A smart community trading ecosystem that helps people save costs, optimize the value of their goods, and live more sustainably.',
+    image: '/img/featured/cando/cando.png',
+    imageAlt: 'cando',
   },
 ];
 
@@ -64,8 +43,8 @@ export default function HomePage() {
           </h1>
 
           <h2 className="intro__tagline">
-            I&apos;m <span className="name">Brittany Chiang</span>, a design-minded front-end software engineer focused on
-            building beautiful interfaces &amp; experiences
+
+            I&apos;m <span className="name">Phuc Nguyen</span>, a full-stack developer crafting scalable web & mobile apps, with a focus on clean UI/UX and efficient system design.
             <span className="emoji technologist"></span>
           </h2>
 
@@ -84,38 +63,26 @@ export default function HomePage() {
           <div className="section__title">Background</div>
           <div className="section__content">
             <p>
-              I&apos;m currently an Engineer at{' '}
-              <a className="underline-link" href="https://www.upstatement.com/" target="_blank" rel="noreferrer">
-                Upstatement
-              </a>{' '}
-              building things for the web with some awesome people. I recently graduated from{' '}
-              <a className="underline-link" href="http://www.ccis.northeastern.edu/" target="_blank" rel="noreferrer">
-                Northeastern University
-              </a>{' '}
-              after completing three awesome six-month co-ops at{' '}
-              <a className="underline-link" href="https://us.mullenlowe.com/" target="_blank" rel="noreferrer">
-                MullenLowe U.S.
-              </a>
-              ,{' '}
-              <a className="underline-link" href="https://starry.com/" target="_blank" rel="noreferrer">
-                Starry
-              </a>
-              , and{' '}
-              <a className="underline-link" href="https://www.apple.com/music/" target="_blank" rel="noreferrer">
-                Apple Music
-              </a>
-              .
+              I&apos;m currently a <strong>Full-Stack Developer</strong> building scalable web and mobile applications,
+              collaborating with teams to deliver efficient and user-friendly solutions.
             </p>
 
             <p>
-              As a software engineer, I enjoy bridging the gap between engineering and design - combining my technical knowledge
-              with my keen eye for design to create a beautiful product. My goal is to always build applications that are
-              scalable and efficient under the hood while providing engaging, pixel-perfect user experiences.
+              With over 2 years of experience, I&apos;ve worked across technologies like AngularJS, Flutter, and .NET,
+              contributing to both frontend interfaces and backend systems. My work ranges from
+              designing clean, intuitive UIs to developing business logic and system workflows in real-world projects.
             </p>
 
             <p>
-              <strong>When I&apos;m not in front of a computer screen</strong>, I&apos;m probably snowboarding, cruising around on my
-              penny board, or crossing off another item on my bucket list.
+              As a developer, I enjoy bridging the gap between engineering and design - combining technical
+              problem-solving with a strong focus on UI/UX to create products that are both functional and
+              visually polished. My goal is to build applications that are reliable, scalable, and provide
+              smooth user experiences.
+            </p>
+
+            <p>
+              When I&apos;m not coding, I spend time exploring new technologies, improving my skills, or planning
+              the next step in my career growth.
             </p>
           </div>
         </section>
@@ -193,7 +160,7 @@ export default function HomePage() {
           </div>
         </section>
 
-        <section className="section featured-projects waypoint">
+        {/* <section className="section featured-projects waypoint">
           <div className="section__title">Featured Projects</div>
           <div className="section__content">
             {featuredProjects.map((project) => (
@@ -243,17 +210,17 @@ export default function HomePage() {
               </div>
             ))}
           </div>
-        </section>
+        </section> */}
 
         <footer className="footer">
           <div className="footer__copyright">
-            <div className="top">
+            {/* <div className="top">
               <span>Designed &amp; Developed by</span>
-            </div>
+            </div> */}
             <div className="bottom">
-              <span>Brittany Chiang</span>
-              <img className="emoji" src="/img/emojis/rockon.png" alt="emoji" />
-              <span>2018</span>
+              <span>Phuc Nguyen</span>
+              <img className="emoji" src="/img/emojis/rocket.png" alt="emoji" />
+              <span>2026</span>
             </div>
           </div>
           <div className="footer__links">
