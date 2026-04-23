@@ -1,17 +1,19 @@
-# v3
+# v4
 
-Third iteration of my personal website built with Jekyll.
+Personal website migrated to Next.js (App Router).
 
-> 📢 **PSA for those who want to fork or copy this repo and use it for their own site:**
->
-> Please be a decent person and give me proper credit by linking back to my website! Refer to this handy [quora post](https://www.quora.com/Is-it-bad-to-copy-other-peoples-code) if you're not sure.
+## Tech Stack
 
-## Dependencies
-
-- [Gulp](https://gulpjs.com/)
+- Next.js 16
+- React 19
+- YAML data source via `js-yaml`
 
 ## Getting Started
 
-1.  `gem install jekyll sass bundler jekyll-minifier jekyll-sitemap`
-2.  `npm install`
-3.  `npm start`
+1. `npm install`
+2. `npm run dev`
+
+## Production
+
+1. `npm run build`
+2. `npm run start`
