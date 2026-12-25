@@ -1,3 +1,13 @@
+- name: Stanford Computational Neuroscience Lab
+  description: Machine learning research using deep learning to measure the relationship between trauma and alcohol use disorder, analyzing the effect of single- and multi-headed models with Shapley values and p-values.
+
+- name: Stanford ACM Machine Learning Group
+  description: NLP Visual Question Answering (VQA) research, including competing in the 2021 Chart Question Answering Challenge. Achieved 90% cross-validation accuracy with CNNs and improved OCR with OpenCV techniques such as Gaussian blurring and erosion/dilation.
+  used:
+      - thing: Python
+      - thing: PyTorch
+      - thing: OpenCV
+
 - name: HABSIM
   url: http://habsim.org/
   code: https://github.com/stanford-ssi/habsim

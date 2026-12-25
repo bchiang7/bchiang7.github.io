@@ -1,16 +1,16 @@
 # Site settings
 name: Richard Chen
 title: Richard Chen | Software Engineer
-description: Software Engineer and computer science student at Stanford University.
+description: Software Engineer at Citadel Securities. Stanford University, B.S. and M.S. in Computer Science.
 url: https://richarddchen.com/
 baseurl: ''
-email: richchen@stanford.edu
+email: rdchen24@gmail.com
 cover: https://richarddchen.com/img/og.png
 logo: https://richarddchen.com/img/emojis/technologist.png
 resume: https://richarddchen.com/resume.pdf
 social:
   - title: email
-    url: mailto:richchen@stanford.edu
+    url: mailto:rdchen24@gmail.com
   - title: github
     url: https://github.com/chenner45
   - title: linkedin

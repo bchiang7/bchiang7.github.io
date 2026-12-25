@@ -1,7 +1,12 @@
-#- company: Citadel Securities
-#  url: https://www.citadelsecurities.com/
-#  time: Fall 2023
-#  position: Software Engineering Intern
+- company: Citadel Securities
+  url: https://www.citadelsecurities.com/
+  time: Jan 2026 - Present
+  position: Software Engineer, Global Controls &amp; Supervision
+
+- company: Citadel Securities
+  url: https://www.citadelsecurities.com/
+  time: Sep 2024 - Jan 2026
+  position: Software Engineer, Regulatory Reporting
 
 - company: Citadel Securities
   url: https://www.citadelsecurities.com/
@@ -10,7 +15,7 @@
 
 - company: Stanford Department of Computer Science
   url: https://cs.stanford.edu/
-  time: Sep 2021 - Present
+  time: Sep 2021 - Jun 2024
   position: Section Leader (TA)
 
 - company: Nuro
@@ -25,20 +30,20 @@
 
 - company: Wells Fargo
   url: https://www.wellsfargo.com/
-  time: June - Aug 2021
+  time: Jun - Aug 2021
   position: Software Engineering Intern
 
 - company: Doctorlingo
   url: https://doctorlingo.com/
-  time: Apr 2020 - June 2021
+  time: Apr 2020 - Jun 2021
   position: Frontend Lead
 
 - company: Element Biosciences
   url: https://www.elementbiosciences.com/
-  time: July - Oct 2020
+  time: Jul - Oct 2020
   position: Software Engineering Intern
 
 - company: San Diego Supercomputer Center
   url: https://www.sdsc.edu/
-  time: Aug 2018 - June 2020
+  time: Aug 2018 - Jun 2020
   position: Research Intern

@@ -1,29 +1,19 @@
 languages:
     - item: Python
-    - item: C++
-    - item: C
-    - item: Java
+    - item: kdb+/q
+    - item: C/C++
+    - item: Go
     - item: SQL
-    - item: JavaScript
-    - item: HTML/CSS
-    - item: Obj. C
-    - item: PHP
 
-frameworks:
-    - item: React
+data_ml:
     - item: PyTorch
     - item: NumPy
     - item: Pandas
-    - item: Flask
-    - item: Node
+    - item: Airflow
 
-tools:
-    - item: Git, GitHub, GitLab
-    - item: Jupyter Notebook
+infrastructure:
+    - item: BigQuery
+    - item: SQL Server
+    - item: Kafka
+    - item: gRPC
     - item: Google Cloud
-
-other:
-    - item: Linux
-    - item: Agile
-    - item: Scrum
-    - item: LaTeX
